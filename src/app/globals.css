@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --primary: #043873;
+  --secondary: #00c2e9;
+  --blueNavy: #0882ee;
+  --aliceBlue100: #ebf1f580;
+  --brightCyan: #0dc4fd1a;
+  --blue100: #ebf1f5;
+  --black100: #001e31e7;
+  --blueLight200: #00c2e957;
+  --lightBlue100: #a5e2f1;
+  --gray-1: #d9d9d926;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-blueNavy: var(--blueNavy);
+  --color-aliceBlue100: var(--aliceBlue100);
+  --color-brightCyan: var(--brightCyan);
+  --color-blue100: var(--blue100);
+  --color-blueLight200: var(--blueLight200);
+  --color-lightBlue100: var(--lightBlue100);
+  --color-black100: var(--black100);
+  --color-gray-1: var(--gray-1);
+  --font-poppins: var(--font-poppins);
+  --font-roboto: var(--font-roboto);
+  --shadow-1: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+@theme {
+  --breakpoint-3xl: 106.25rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--black100);
+  font-family: var(--font-poppins);
+}
+
+.filterHover:hover img {
+  filter: brightness(0) saturate(100%) invert(76%) sepia(43%) saturate(7315%)
+    hue-rotate(150deg) brightness(100%) contrast(101%);
+}
+
+.main-content:before {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.027);
+  height: 100%;
+  width: 100%;
+  background-color: #000000c4;
+  content: "";
+  z-index: 99;
+}
+.main-content {
+  position: fixed;
+}

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.container {
+  @apply w-[95%] max-w-[1500px] mx-auto;
+}
+.overlayBg {
+  @apply relative before:bg-[#00000096] before:w-full before:h-full before:absolute before:left-0 before:top-0 before:block;
+}
+.h1WhiteCenter {
+  @apply text-center text-white text-5xl font-bold max-lg:text-3xl;
+}
+.gradient50 {
+  @apply bg-[linear-gradient(91.08deg,_#0F6FDF_-56.15%,_#00C2E9_131.91%)];
+}
+.headerArrow {
+  @apply ml-1 group-hover:rotate-180 transition-transform;
+}
+.contact-circleIcon {
+  @apply text-white max-lg:w-5 max-lg:h-5;
+}
+.link-hover{
+  @apply hover:text-[#00c2e9] transition-all duration-300;
+}
